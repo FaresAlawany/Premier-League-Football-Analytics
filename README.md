@@ -2,7 +2,7 @@ Premier League Football Analytics (2016–2026)
 
 Project Overview
 
-An interactive Football Analytics project built using Microsoft Power BI, analyzing Premier League player performance across 11 seasons (2016–2027).
+An interactive Football Analytics project built using Microsoft Power BI, analyzing Premier League player performance across 11 seasons (2016–2026).
 
 The project explores player statistics, performance trends, team comparisons, positional analysis, and Gameweek insights through an interactive multi-page dashboard.
 
