@@ -16,27 +16,26 @@ Project Objectives
 
 Dashboard Preview
 
-01. Overview
+The dashboard consists of six interactive pages:
 
-<!-- Add Overview screenshot here -->02. Player Dossier
+Overview| Player Dossier
+"Overview" (Screenshots/Overview.png)| "Player Dossier" (Screenshots/Player_Dossier.png)
 
-<!-- Add Player Dossier screenshot here -->03. Head-to-Head
+Head-to-Head| Clubs
+"Head-to-Head" (Screenshots/Head_to_Head.png)| "Clubs" (Screenshots/Clubs.png)
 
-<!-- Add Head-to-Head screenshot here -->04. Clubs
+Roles| Matchweeks
+"Roles" (Screenshots/Roles.png)| "Matchweeks" (Screenshots/Matchweeks.png)
 
-<!-- Add Clubs screenshot here -->05. Roles
+Dashboard Features
 
-<!-- Add Roles screenshot here -->06. Matchweeks
-
-<!-- Add Matchweeks screenshot here -->Dashboard Features
-
-Page| Description
-Overview| General performance insights and key statistics
-Player Dossier| Detailed individual player analysis
-Head-to-Head| Interactive comparison between two players
-Clubs| Team-level performance analysis
-Roles| Performance analysis by player position
-Matchweeks| Gameweek-level performance insights
+Dashboard Page| Description
+Overview| Provides a high-level summary of player performance and key statistics across seasons.
+Player Dossier| Offers detailed insights into an individual player's performance, statistics, and history.
+Head-to-Head| Enables direct performance comparisons between two selected players.
+Clubs| Explores team-level statistics and player contributions across clubs.
+Roles| Analyzes performance patterns across different player positions (FWD, MID, DEF, GK).
+Matchweeks| Examines player performance and point distribution across Gameweeks.
 
 Key Performance Indicators
 
