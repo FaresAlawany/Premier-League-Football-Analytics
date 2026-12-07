@@ -126,8 +126,10 @@ Premier-League-Football-Analytics/
 
 **Fares Mohamed**
 
-- [LinkedIn](https://www.linkedin.com/in/faresalawany/)
-- [GitHub](https://github.com/FaresAlawany)
+Aspiring Data Engineer | Data Analytics & Business Intelligence
+
+- GitHub: [@FaresAlawany](https://github.com/FaresAlawany)
+- LinkedIn: [Fares Mohamed](https://www.linkedin.com/in/faresalawany/)
 
 ---
 
