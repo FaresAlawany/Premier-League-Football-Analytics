@@ -133,4 +133,4 @@ Aspiring Data Engineer | Data Analytics & Business Intelligence
 
 ---
 
-This project was developed for football data analysis, visualization, and portfolio demonstration.
+This project was developed for football data analysis, visualization .
