@@ -59,7 +59,7 @@ The dashboard consists of six interactive pages:
 
 ## Data Model
 
-The project uses a **Star Schema** data model to organize and analyze football data efficiently.
+The project uses a **Galaxy Schema** data model to organize and analyze football data efficiently.
 
 ![Data Model](Screenshots/Data_Model.png)
 
